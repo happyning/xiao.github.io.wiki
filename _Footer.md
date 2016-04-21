@@ -1,1 +1,1 @@
-哈哈。foot是什么？
+哈哈。`<div style="color:orange;">`foot是什么？</div>
