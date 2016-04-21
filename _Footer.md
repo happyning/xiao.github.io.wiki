@@ -1,1 +1,1 @@
-哈哈。<div style="color:orange;">foot是什么？</div>
+哈哈。<div style="color:orange;">foot是什么？</div>[baidu.com](http://baidu.com)
